@@ -8,6 +8,7 @@ import org.springframework.data.annotation.CreatedBy;
 import com.fasterxml.jackson.annotation.JsonManagedReference;
 import com.learn.ecotrack.entities.User;
 import com.learn.ecotrack.entities.WorkShop;
+import com.learn.ecotrack.enums.PaymentStatus;
 
 import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;
@@ -30,5 +31,12 @@ public class EnrollmentsDto {
 	private WorkShop workShop;
 	
 	private LocalDateTime enrolledAt;
+	
+	private Double amount;
+	private String razorpayOrderId;
+	private String razorpayPaymentId;
+	private PaymentStatus paymentStatus;
+	
+
 
 }

@@ -56,7 +56,7 @@ public class WorkShopServiceImpl  implements WorkShopService{
 	@Override
 	public List<WorkShopDto> getAllWorkshops() {
 		
-		return workShopRepository.findAll().stream()
+		return workShopRepository.findAllBy().stream()
 		 .map(w->modelMapper.map(w, WorkShopDto.class)).toList();	
 		
 	}

@@ -7,4 +7,6 @@ public interface EnrollmentService {
 	
   EnrollmentsDto enroll(String userId,int workshopId);
 
+  void confirmPayment(String orderId, String paymentId);
+
 }
